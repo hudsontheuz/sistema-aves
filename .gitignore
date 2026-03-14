@@ -1,0 +1,41 @@
+# Delphi build
+*.dcu
+*.ddp
+*.dsk
+*.local
+*.identcache
+*.stat
+*.tvsconfig
+*.map
+*.rsm
+*.drc
+*.o
+*.ppu
+*.or
+*.obj
+
+# Executáveis e libs gerados
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.bpi
+*.apk
+*.app
+*.ipa
+
+# Pastas de saída
+Win32/
+Win64/
+Debug/
+Release/
+__history/
+__recovery/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+Thumbs.db
+.DS_Store
